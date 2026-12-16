@@ -2,6 +2,6 @@ public class Main {
     public static void main(String[] args) {
         Saludo saludo = new Saludo();
         System.out.println(saludo.generarSaludo("Mundo"));
-        System.out.println("Version 1.0.0, listo para produccion");
+        System.out.println("Version 1.0.0, listo para produccion y arreglado el error/bug");
     }
 }
